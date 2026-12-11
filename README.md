@@ -68,8 +68,10 @@ INSTALLED_APPS = [
 
 
 OUTPUT:
+<img width="1875" height="992" alt="Screenshot 2026-12-11 161003" src="https://github.com/user-attachments/assets/a14456df-0cb9-4a53-8ef7-ea0a32c2d048" />
+
 <img width="1727" height="976" alt="Screenshot 2026-12-11 160239" src="https://github.com/user-attachments/assets/0379a086-d9d7-43d3-bb7f-f3c9a07ade33" />
-<img width="1917" height="903" alt="Screenshot 2026-12-11 155801" src="https://github.com/user-attachments/assets/48b1b5c6-af75-4acf-8ce4-9e8550e58282" />
+
 
 
 
