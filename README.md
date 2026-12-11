@@ -31,7 +31,47 @@ Execute Django admin using localhost and create details for 10 entries
 
 PROGRAM:
 
+models.py
+```
+from django.db import models
+
+class Student(models.Model):
+    name = models.CharField(max_length=100)
+    register_number = models.IntegerField(unique=True)
+    department = models.CharField(max_length=50)
+    course = models.CharField(max_length=100)
+    email = models.EmailField()
+
+    def __str__(self):
+        return self.name
+```
+admin.py
+```
+from django.contrib import admin
+from .models import Student
+admin.site.register(Student)
+```
+settings.py
+```
+
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'courses'
+]
+```
+
+
+
 OUTPUT:
+<img width="1727" height="976" alt="Screenshot 2026-12-11 160239" src="https://github.com/user-attachments/assets/0379a086-d9d7-43d3-bb7f-f3c9a07ade33" />
+<img width="1917" height="903" alt="Screenshot 2026-12-11 155801" src="https://github.com/user-attachments/assets/48b1b5c6-af75-4acf-8ce4-9e8550e58282" />
+
+
 
 RESULT
 
